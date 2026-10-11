@@ -18,4 +18,5 @@ if __name__  == "__main__":
     bmw = Car("BMW","petrol")
     bmw.start()
     bmw.stop()
+    print(bmw.__dict__)
 

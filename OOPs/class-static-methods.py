@@ -6,6 +6,7 @@ class Car:
 
     def __init__(self,name:str):
         print(f"The {name} is manufactured")
+        self.name = name
 
 
     @classmethod
@@ -20,3 +21,4 @@ class Car:
 
 Car1 = Car("Audi")
 Car1.method2()
+print(Car1.__dict__)
